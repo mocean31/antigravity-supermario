@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Mario Arcade</title>
+  <!-- Retro Pixel Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="game-container">
+    <!-- Retro Arcade Cabinet HUD -->
+    <div class="hud">
+      <div class="hud-item">
+        <div class="hud-label">MARIO</div>
+        <div id="score" class="hud-value">000000</div>
+      </div>
+      <div class="hud-item">
+        <div class="hud-label">COINS</div>
+        <div id="coins" class="hud-value">🪙 x00</div>
+      </div>
+      <div class="hud-item">
+        <div class="hud-label">WORLD</div>
+        <div class="hud-value">1-1</div>
+      </div>
+      <div class="hud-item">
+        <div class="hud-label">LIVES</div>
+        <div id="lives" class="hud-value">❤️ x3</div>
+      </div>
+    </div>
+
+    <!-- Canvas Wrapper with custom arcade bezel shadow -->
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas" width="800" height="480"></canvas>
+      
+      <!-- Start Screen / Game Over Screen Overlays -->
+      <div id="screenOverlay" class="screen-overlay show">
+        <div class="overlay-content">
+          <h1 id="overlayTitle">SUPER MARIO</h1>
+          <p id="overlaySubtitle">PRESS ENTER TO START</p>
+          <div class="instructions">
+            <p>◀ ▶ : MOVE</p>
+            <p>SPACE : JUMP</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
